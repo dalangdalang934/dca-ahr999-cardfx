@@ -3,6 +3,10 @@
 // ahr999x power-law hoarding & top-escape valuation metrics.
 //
 // Live 12-language Average-Down (DCA), Bitcoin ahr999 & Blind Kline tools:
+//   - https://holdwins.com/crypto-price/ (比特币价格：1 BTC 到 USD 美元与人民币实时换算器)
+//   - https://holdwins.com/crypto-price/eth/ (以太坊价格：1 ETH 到 USD 美元与人民币实时换算器)
+//   - https://holdwins.com/en/crypto-price/ (1 BTC to USD, EUR & GBP Live Calculator)
+//   - https://holdwins.com/en/crypto-price/eth/ (1 ETH to USD, EUR & GBP Live Calculator)
 //   - https://holdwins.com/average-down-calculator/ (现货与合约补仓解套均价计算器)
 //   - https://holdwins.com/zh-tw/average-down-calculator/ (現貨＆合約攤平計算機)
 //   - https://holdwins.com/en/average-down-calculator/ (Average-Down & Break-Even Solver)
